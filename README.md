@@ -21,7 +21,7 @@ Security researcher doing red-team tooling, CTF/cert prep and OSINT. Outside of 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,bash,linux,kde,qt,cmake,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,bash,linux,qt,cmake,git&theme=dark" />
 
 </div>
 
