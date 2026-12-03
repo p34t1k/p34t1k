@@ -1,100 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=p34t1k&fontColor=ffffff&fontSize=60&fontAlignY=35&animation=fadeIn" width="100%"/>
+<img src="assets/hero.svg" width="100%" alt="p34t1k: security researcher doing red-team tooling, CTF and cert prep and OSINT, and building Linux tools">
 
-<a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=5EC8D8&center=true&vCenter=true&width=600&lines=Security+researcher+%7C+red-team+tooling;Builds+and+ships+his+own+Linux+tools;Reverse-engineers+hardware+for+fun" alt="Typing SVG" /></a>
+<a href="https://github.com/p34t1k/Mcenter"><img src="assets/mcenter.svg" width="49%" alt="Mcenter: control centre for MSI laptops, a fork of MControlCenter"></a>
+<a href="https://github.com/p34t1k/castdeck"><img src="assets/castdeck.svg" width="49%" alt="castdeck: cast a Linux screen with audio to Google Cast receivers"></a>
+<a href="https://github.com/p34t1k/vm-host-modules"><img src="assets/vm-host-modules.svg" width="49%" alt="vm-host-modules: VMware host modules with Linux 7.x fixes and DKMS"></a>
+<a href="https://github.com/p34t1k/ultron"><img src="assets/ultron.svg" width="49%" alt="ultron: local-first voice assistant and KDE theme"></a>
 
-<br>
-
-<a href="https://github.com/p34t1k/Mcenter"><img alt="Mcenter" src="https://img.shields.io/github/stars/p34t1k/Mcenter?style=flat-square&label=Mcenter&color=2c5364"></a>
-<a href="https://github.com/p34t1k/castdeck"><img alt="castdeck" src="https://img.shields.io/github/stars/p34t1k/castdeck?style=flat-square&label=castdeck&color=2c5364"></a>
-<a href="https://github.com/p34t1k/vm-host-modules"><img alt="vm-host-modules" src="https://img.shields.io/github/stars/p34t1k/vm-host-modules?style=flat-square&label=vm-host-modules&color=2c5364"></a>
-<a href="https://github.com/p34t1k/ultron"><img alt="ultron" src="https://img.shields.io/github/stars/p34t1k/ultron?style=flat-square&label=ultron&color=2c5364"></a>
-<img alt="repos" src="https://img.shields.io/badge/repos-150%2B-0f2027?style=flat-square">
-<img alt="archived forks" src="https://img.shields.io/badge/archived%20forks-140-lightgrey?style=flat-square">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=p34t1k&theme=github_dark" width="100%" alt="GitHub activity graph">
 
 </div>
 
-### 👋 About
+<sub>Mcenter began as a fork of <a href="https://github.com/MControlSuite/MControlCenter">MControlCenter</a> by Dmitry Serov and contributors; unofficial, not affiliated with MSI. vm-host-modules builds on <a href="https://github.com/bytium/vm-host-modules">bytium</a> and <a href="https://github.com/mkubecek/vmware-host-modules">mkubecek</a>.</sub>
 
-Security researcher doing red-team tooling, CTF/cert prep and OSINT. Outside of that I build and ship my own Linux tools — currently a control centre for MSI laptops, a screen-casting app, kernel module maintenance for VMware, and a local voice assistant.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,python,bash,linux,qt,cmake,git&theme=dark" />
-
-</div>
-
----
-
-## 🔨 Featured — things I built and maintain
-
-Everything else on this profile is either a small script or security-research reference material I keep around; these four are the repos I actively ship.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Mcenter](https://github.com/p34t1k/Mcenter)**
+<details>
+<summary><b>🧰 Smaller scripts and reference collections</b></summary>
 <br>
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-<img alt="Qt" src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white">
-<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/Mcenter?style=flat-square&color=2c5364">
-
-Open-source control centre for MSI laptops: dashboard, fan curves, power modes, charge limit, battery calibration, keyboard lighting, D-Bus API and KDE integration. `.deb` and `.rpm` releases. Formerly MControlCenter; began as a fork of [MControlSuite/MControlCenter](https://github.com/MControlSuite/MControlCenter) by Dmitry Serov and contributors. Unofficial, not affiliated with MSI.
-
-`#personal` `#hardware` `#kde` `#linux`
-
-</td>
-<td width="50%" valign="top">
-
-**[castdeck](https://github.com/p34t1k/castdeck)**
-<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/castdeck?style=flat-square&color=2c5364">
-
-Cast a whole Linux screen, with desktop audio, to Google Cast receivers: Chromecast, smart TVs and classroom panels. No browser needed. GUI, tray and CLI. Tested on one receiver and one Linux setup so far.
-
-`#personal` `#linux`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[vm-host-modules](https://github.com/p34t1k/vm-host-modules)**
-<br>
-<img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white">
-<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/vm-host-modules?style=flat-square&color=2c5364">
-
-VMware Workstation `vmmon`/`vmnet` host modules with Linux 7.x build fixes and DKMS auto-rebuild on kernel updates. Continues [bytium/vm-host-modules](https://github.com/bytium/vm-host-modules), itself based on [mkubecek/vmware-host-modules](https://github.com/mkubecek/vmware-host-modules).
-
-`#personal` `#linux`
-
-</td>
-<td width="50%" valign="top">
-
-**[ultron](https://github.com/p34t1k/ultron)**
-<br>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/ultron?style=flat-square&color=2c5364">
-
-Local-first voice assistant and KDE theme: rule engine, then local LLM, then Claude, with system actions behind safety gates.
-
-`#personal` `#ai` `#automation` `#voice-assistant`
-
-</td>
-</tr>
-</table>
-
-## 📈 GitHub stats
-
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=p34t1k&theme=tokyonight&hide_border=true&background=0D1117" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=p34t1k&theme=tokyonight" width="48%"/>
-</div>
-
-## 🧰 Smaller personal scripts
 
 Public, written by me, each does one small job:
 
@@ -109,7 +30,11 @@ Reference collections I maintain:
 
 <sub>A few other personal repos — `job-search`, `Linkedin-Post-automation`, `KDE-Connect-Custom-Setup` — are private, plus an empty `test` scratch repo; not listed here since there's nothing public to see.</sub>
 
-## 📚 How the other 140+ repos are organized
+</details>
+
+<details>
+<summary><b>📚 How the other 140+ repos are organized</b></summary>
+<br>
 
 The rest of this account is years of accumulated security-research material — red-team tooling, CTF/cert prep, reference clones. **All 140 forks are archived** (checked commit history on every one, confirmed zero original edits from me), kept around purely as searchable reference, not as active projects. Archiving is reversible (`gh repo unarchive <repo>`).
 
@@ -144,7 +69,4 @@ Everything is tagged with GitHub topics on two independent axes, classified from
 
 **Going forward**: every new repo (created or forked) gets tagged with one nature + relevant domain topic(s) at creation time — `gh repo edit <repo> --add-topic <tag>`. Keeps this list from rotting back into chaos.
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" width="100%"/>
-</div>
-</content>
+</details>

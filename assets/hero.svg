@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260">
+<style>.t{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,24px)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+@keyframes sweep{0%{stroke-dashoffset:1000}100%{stroke-dashoffset:0}}
+.o1{animation:drift 11s ease-in-out infinite}.o2{animation:drift 14s ease-in-out infinite reverse}
+.dot{animation:blink 2s ease-in-out infinite}.edge{stroke-dasharray:160 840;animation:sweep 7s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="c"><rect x="1" y="1" width="878" height="258" rx="18"/></clipPath>
+<radialGradient id="a"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="880" height="260" fill="#0b0f17"/><rect width="880" height="260" fill="url(#p)"/>
+<circle class="o1" cx="721.5999999999999" cy="0" r="234.0" fill="url(#a)"/><circle class="o2" cx="70.4" cy="260" r="195.0" fill="url(#b)"/></g>
+<rect x="1" y="1" width="878" height="258" rx="18" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<rect class="edge" pathLength="1000" x="1" y="1" width="878" height="258" rx="18" fill="none" stroke="url(#g)" stroke-width="1.6"/>
+<circle class="dot" cx="48" cy="52" r="5" fill="#3dffb0"/><text class="m" x="64" y="57" font-size="13" fill="#8fa3c0">security researcher / builder</text>
+<text class="t" x="42" y="135" font-size="76" font-weight="800" letter-spacing="-2" fill="url(#g)">p34t1k</text>
+<text class="t" x="46" y="172" font-size="19" fill="#e6edf7">Red-team tooling by trade. Linux tools I actually use, built in the open.</text>
+<rect x="46" y="200" width="81.2" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="86.6" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">red-team</text><rect x="135.2" y="200" width="59.0" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="164.7" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">OSINT</text><rect x="202.2" y="200" width="133.0" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="268.7" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">CTF / cert prep</text><rect x="343.2" y="200" width="59.0" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="372.7" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">Linux</text><rect x="410.2" y="200" width="44.2" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="432.3" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">KDE</text><rect x="462.4" y="200" width="81.2" height="24" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/><text class="m" x="503.0" y="216" font-size="12" fill="#c9d6ea" text-anchor="middle">hardware</text></svg>
