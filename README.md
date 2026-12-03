@@ -6,16 +6,18 @@
 
 <br>
 
-<a href="https://github.com/p34t1k/MControlCenter"><img alt="MControlCenter" src="https://img.shields.io/github/stars/p34t1k/MControlCenter?style=flat-square&label=MControlCenter&color=2c5364"></a>
+<a href="https://github.com/p34t1k/Mcenter"><img alt="Mcenter" src="https://img.shields.io/github/stars/p34t1k/Mcenter?style=flat-square&label=Mcenter&color=2c5364"></a>
+<a href="https://github.com/p34t1k/castdeck"><img alt="castdeck" src="https://img.shields.io/github/stars/p34t1k/castdeck?style=flat-square&label=castdeck&color=2c5364"></a>
+<a href="https://github.com/p34t1k/vm-host-modules"><img alt="vm-host-modules" src="https://img.shields.io/github/stars/p34t1k/vm-host-modules?style=flat-square&label=vm-host-modules&color=2c5364"></a>
 <a href="https://github.com/p34t1k/ultron"><img alt="ultron" src="https://img.shields.io/github/stars/p34t1k/ultron?style=flat-square&label=ultron&color=2c5364"></a>
-<img alt="repos" src="https://img.shields.io/badge/repos-152-0f2027?style=flat-square">
+<img alt="repos" src="https://img.shields.io/badge/repos-150%2B-0f2027?style=flat-square">
 <img alt="archived forks" src="https://img.shields.io/badge/archived%20forks-140-lightgrey?style=flat-square">
 
 </div>
 
 ### 👋 About
 
-Security researcher doing red-team tooling, CTF/cert prep and OSINT. Outside of that I build and ship my own Linux tools — currently a hardware control center for my own MSI laptop and a local voice assistant.
+Security researcher doing red-team tooling, CTF/cert prep and OSINT. Outside of that I build and ship my own Linux tools — currently a control centre for MSI laptops, a screen-casting app, kernel module maintenance for VMware, and a local voice assistant.
 
 <div align="center">
 
@@ -27,21 +29,47 @@ Security researcher doing red-team tooling, CTF/cert prep and OSINT. Outside of 
 
 ## 🔨 Featured — things I built and maintain
 
-Everything else on this profile is either a small script or security-research reference material I keep around; these two are the only repos I actively ship.
+Everything else on this profile is either a small script or security-research reference material I keep around; these four are the repos I actively ship.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[MControlCenter](https://github.com/p34t1k/MControlCenter)**
+**[Mcenter](https://github.com/p34t1k/Mcenter)**
 <br>
 <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
 <img alt="Qt" src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white">
-<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/MControlCenter?style=flat-square&color=2c5364">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/Mcenter?style=flat-square&color=2c5364">
 
-Linux control center for MSI laptops — power modes, fan curves, charge limit, keyboard RGB, battery calibration, dGPU boot mode. Hardware support reverse-engineered myself, no reused private MSI credentials. CI across 5 distros.
+Open-source control centre for MSI laptops: dashboard, fan curves, power modes, charge limit, battery calibration, keyboard lighting, D-Bus API and KDE integration. `.deb` and `.rpm` releases. Formerly MControlCenter; began as a fork of [MControlSuite/MControlCenter](https://github.com/MControlSuite/MControlCenter) by Dmitry Serov and contributors. Unofficial, not affiliated with MSI.
 
 `#personal` `#hardware` `#kde` `#linux`
+
+</td>
+<td width="50%" valign="top">
+
+**[castdeck](https://github.com/p34t1k/castdeck)**
+<br>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/castdeck?style=flat-square&color=2c5364">
+
+Cast a whole Linux screen, with desktop audio, to Google Cast receivers: Chromecast, smart TVs and classroom panels. No browser needed. GUI, tray and CLI. Tested on one receiver and one Linux setup so far.
+
+`#personal` `#linux`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[vm-host-modules](https://github.com/p34t1k/vm-host-modules)**
+<br>
+<img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/vm-host-modules?style=flat-square&color=2c5364">
+
+VMware Workstation `vmmon`/`vmnet` host modules with Linux 7.x build fixes and DKMS auto-rebuild on kernel updates. Continues [bytium/vm-host-modules](https://github.com/bytium/vm-host-modules), itself based on [mkubecek/vmware-host-modules](https://github.com/mkubecek/vmware-host-modules).
+
+`#personal` `#linux`
 
 </td>
 <td width="50%" valign="top">
@@ -51,7 +79,7 @@ Linux control center for MSI laptops — power modes, fan curves, charge limit, 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="last commit" src="https://img.shields.io/github/last-commit/p34t1k/ultron?style=flat-square&color=2c5364">
 
-Local, offline-first voice assistant — mic → whisper → LLM → TTS, with hands-on-the-system actions gated behind a spoken confirmation. Runs entirely on-device.
+Local-first voice assistant and KDE theme: rule engine, then local LLM, then Claude, with system actions behind safety gates.
 
 `#personal` `#ai` `#automation` `#voice-assistant`
 
@@ -91,7 +119,7 @@ Everything is tagged with GitHub topics on two independent axes, classified from
 
 | Tag | Meaning | Count |
 |---|---|---|
-| [`personal`](https://github.com/p34t1k?tab=repositories&topic=personal) | Something I actually wrote myself (not a fork) | 12 |
+| [`personal`](https://github.com/p34t1k?tab=repositories&topic=personal) | Something I actually wrote myself (not a fork) | 11 |
 | [`tool`](https://github.com/p34t1k?tab=repositories&topic=tool) | Runnable software — forked or written, does a task | 85 |
 | [`reference`](https://github.com/p34t1k?tab=repositories&topic=reference) | Non-executable knowledge: guides, cheatsheets, mindmaps, writeups, exam prep | 53 |
 | [`payload`](https://github.com/p34t1k?tab=repositories&topic=payload) | Raw exploit code / shellcode / malware samples / ransomware PoCs — handle with care | 7 |
