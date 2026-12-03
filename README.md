@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="p34t1k: security researcher doing red-team tooling, CTF and cert prep and OSINT, and building Linux tools">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="pratik (p34t1k): security researcher doing red-team tooling and building Linux tools"></picture>
 
-<a href="https://github.com/p34t1k/Mcenter"><img src="assets/mcenter.svg" width="49%" alt="Mcenter: control centre for MSI laptops, a fork of MControlCenter"></a>
-<a href="https://github.com/p34t1k/castdeck"><img src="assets/castdeck.svg" width="49%" alt="castdeck: cast a Linux screen with audio to Google Cast receivers"></a>
-<a href="https://github.com/p34t1k/vm-host-modules"><img src="assets/vm-host-modules.svg" width="49%" alt="vm-host-modules: VMware host modules with Linux 7.x fixes and DKMS"></a>
-<a href="https://github.com/p34t1k/ultron"><img src="assets/ultron.svg" width="49%" alt="ultron: local-first voice assistant and KDE theme"></a>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=p34t1k&theme=github_dark" width="100%" alt="GitHub activity graph">
+<a href="https://github.com/p34t1k/Mcenter"><picture><source media="(prefers-color-scheme: light)" srcset="assets/mcenter-light.svg"><img src="assets/mcenter-dark.svg" width="100%" alt="Mcenter: Control centre for MSI laptops: fans, power modes, battery, lighting"></picture></a>
+<a href="https://github.com/p34t1k/castdeck"><picture><source media="(prefers-color-scheme: light)" srcset="assets/castdeck-light.svg"><img src="assets/castdeck-dark.svg" width="100%" alt="castdeck: Cast a Linux screen with audio to Google Cast TVs and panels"></picture></a>
+<a href="https://github.com/p34t1k/vm-host-modules"><picture><source media="(prefers-color-scheme: light)" srcset="assets/vm-host-modules-light.svg"><img src="assets/vm-host-modules-dark.svg" width="100%" alt="vm-host-modules: VMware host modules for Linux 7.x, rebuilt automatically via DKMS"></picture></a>
+<a href="https://github.com/p34t1k/ultron"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ultron-light.svg"><img src="assets/ultron-dark.svg" width="100%" alt="ultron: Local-first voice assistant and KDE theme with safety gates"></picture></a>
 
 </div>
 
