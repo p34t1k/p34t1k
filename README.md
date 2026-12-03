@@ -18,15 +18,15 @@
 Public, written by me, each does one small job:
 
 - [Default_Camera_Changer.sh](https://github.com/p34t1k/Default_Camera_Changer.sh) — swaps the default camera to USB so I don't have to do it manually before every call
-- [DigiSpark-ReverseShell](https://github.com/p34t1k/DigiSpark-ReverseShell) — a basic DigiSpark HID injection payload
-- [php-reverse-shell](https://github.com/p34t1k/php-reverse-shell) — a minimal PHP reverse shell
+- [DigiSpark-ReverseShell](https://github.com/p34t1k/DigiSpark-ReverseShell) — HID dropper: BITS download, hidden PS window, scheduled-task persistence (CTF/lab use)
+- [php-reverse-shell](https://github.com/p34t1k/php-reverse-shell) — PHP reverse shell via fsockopen + exec loop with built-in cd (CTF/lab use)
 
 Reference collections I maintain:
 
 - [Web-Pentesting-Books](https://github.com/p34t1k/Web-Pentesting-Books) — a collection of web pentesting books
 - [learn-aws](https://github.com/p34t1k/learn-aws) — AWS concepts with worked examples
 
-<sub>A few other personal repos — `job-search`, `Linkedin-Post-automation`, `KDE-Connect-Custom-Setup` — are private, plus an empty `test` scratch repo; not listed here since there's nothing public to see.</sub>
+<sub>A few other personal repos — `job-search`, `KDE-Connect-Custom-Setup` — are private; not listed here since there's nothing public to see.</sub>
 
 </details>
 
@@ -34,7 +34,7 @@ Reference collections I maintain:
 <summary><b>📚 How the other 140+ repos are organized</b></summary>
 <br>
 
-The rest of this account is years of accumulated security-research material — red-team tooling, CTF/cert prep, reference clones. **All 140 forks are archived** (checked commit history on every one, confirmed zero original edits from me), kept around purely as searchable reference, not as active projects. Archiving is reversible (`gh repo unarchive <repo>`).
+The rest of this account is years of accumulated security-research material — red-team tooling, CTF/cert prep, reference clones. Most forks contain zero original edits and are kept purely as searchable reference, not active projects. Archiving them progressively — `gh repo archive <repo>` / `gh repo unarchive <repo>` to reverse.
 
 Everything is tagged with GitHub topics on two independent axes, classified from actual repo content rather than just names:
 
