@@ -19,6 +19,7 @@ Public, written by me, each does one small job:
 
 - [Default_Camera_Changer.sh](https://github.com/p34t1k/Default_Camera_Changer.sh) — swaps the default camera to USB so I don't have to do it manually before every call
 - [hid-toolkit](https://github.com/p34t1k/hid-toolkit) — ATtiny85 + Pico HID payloads: dropper, Wi-Fi stealer, keylogger, SAM dump, UAC bypass + original DuckyScript engine (CTF/lab)
+- [hid-flasher](https://github.com/p34t1k/hid-flasher) — PyQt6 GUI flash tool for ATtiny85 and Pico; syncs payloads from hid-toolkit, compiles via arduino-cli, auto-detects Pico mounts
 - [php-reverse-shell](https://github.com/p34t1k/php-reverse-shell) — PHP reverse shell via fsockopen + exec loop with built-in cd (CTF/lab use)
 
 Reference collections I maintain:
